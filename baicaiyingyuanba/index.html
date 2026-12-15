@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白菜影院_高清电影在线观看_白菜影院免费影视平台</title>
+<meta name="description" content="白菜影院是专注高清影视在线观看的免费平台，提供电影、剧集、纪录片、动漫等海量片源，支持多端流畅播放与个性化片单推荐，打造轻量清爽的观影体验。">
+<meta name="keywords" content="白菜影院,高清电影在线观看,免费影视平台">
+<meta name="author" content="白菜影院">
+<meta property="og:title" content="白菜影院_高清电影在线观看_白菜影院免费影视平台">
+<meta property="og:description" content="白菜影院是专注高清影视在线观看的免费平台，提供电影、剧集、纪录片、动漫等海量片源，支持多端流畅播放与个性化片单推荐。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f5c4b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5c4b;
+  --brand-2:#1c8f74;
+  --accent:#e8a33d;
+  --ink:#12211d;
+  --muted:#5b6f69;
+  --line:#dfe8e4;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(15,92,75,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand-2);font-weight:700;text-transform:uppercase;margin-bottom:.5rem}
+.lead{color:var(--muted);font-size:1.02rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;flex-wrap:wrap;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;color:var(--brand);
+  letter-spacing:.02em;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(28,143,116,.35);
+}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink);font-size:.94rem;font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:#e3f1ec;color:var(--brand);text-decoration:none;
+}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .85rem}
+.search-box input{
+  border:0;outline:0;background:transparent;font:inherit;font-size:.9rem;width:9.5rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#93a59f}
+.search-box button{
+  border:0;cursor:pointer;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.4rem .8rem;font:inherit;font-size:.85rem;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-2)}
+.burger{
+  display:none;border:1px solid var(--line);background:var(--card);border-radius:10px;
+  width:42px;height:42px;cursor:pointer;font-size:1.2rem;color:var(--brand);
+}
+@media (max-width:860px){
+  .nav-links{
+    display:none;width:100%;flex-direction:column;gap:.2rem;
+    padding:.6rem 0 .2rem;border-top:1px dashed var(--line);margin-top:.4rem;
+  }
+  .nav-links.open{display:flex}
+  .burger{display:block}
+  .nav-tools{order:3}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(28,143,116,.22),transparent 62%),
+    linear-gradient(160deg,#0f5c4b 0%,#14705c 58%,#1c8f74 100%);
+  color:#eaf6f2;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero h1{color:#fff;max-width:20em}
+.hero .lead{color:#cfe8e0;max-width:44em;font-size:1.05rem}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  color:#f4fbf9;border-radius:999px;padding:.3rem .9rem;font-size:.85rem;margin-bottom:1rem;
+}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2a1a02}
+.btn-primary:hover{background:#f2b657;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(232,163,61,.36);color:#2a1a02}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.45);color:#f4fbf9}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;color:#fff}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:2.4rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);
+  border-radius:14px;padding:.85rem 1rem;
+}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff}
+.hero-stats span{font-size:.82rem;color:#c8e5dc}
+@media (max-width:640px){
+  .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 1px 0 rgba(15,92,75,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6ddd5;
+}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#dce9e4}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .thumb img{transform:scale(1.04)}
+.card .body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card h3{margin-bottom:.35rem;font-size:1.08rem}
+.card .meta{font-size:.8rem;color:var(--muted);margin-bottom:.6rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.card p{font-size:.92rem;color:var(--muted);margin-bottom:.9rem}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.16rem .6rem;border-radius:999px;
+  background:#e3f1ec;color:var(--brand);font-weight:600;margin-right:.3rem;margin-bottom:.3rem;
+}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+
+/* like / fav buttons */
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .75rem;font:inherit;font-size:.82rem;color:var(--muted);cursor:pointer;
+  transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.active{background:#e3f1ec;border-color:var(--brand-2);color:var(--brand);font-weight:700}
+.icon-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* filter chips */
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font:inherit;font-size:.88rem;color:var(--muted);cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.no-result{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:12px;
+  color:var(--muted);text-align:center;background:#fff;
+}
+.no-result.show{display:block}
+
+/* article list */
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;margin-bottom:1rem;
+}
+.article h3{margin-bottom:.4rem}
+.article .meta{font-size:.8rem;color:var(--muted);margin-bottom:.6rem}
+.article p{font-size:.94rem;color:var(--muted);margin:0}
+.article .expand{display:none;margin-top:.7rem;font-size:.94rem;color:var(--muted)}
+.article .expand.show{display:block}
+.link-btn{
+  border:0;background:none;padding:0;font:inherit;font-size:.86rem;font-weight:700;
+  color:var(--brand);cursor:pointer;
+}
+.link-btn:hover{color:var(--brand-2);text-decoration:underline}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;border:0;background:none;font:inherit;font-weight:700;
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{background:#f0f7f4}
+.faq-q .plus{color:var(--brand-2);font-weight:800;transition:transform .2s ease}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* about / stats */
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.4rem,3vw,2.2rem);
+}
+.panel-soft{background:linear-gradient(180deg,#ffffff,#f0f7f4);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.4rem,3vw,2.2rem)}
+.duo{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,2.4rem);align-items:center}
+@media (max-width:860px){.duo{grid-template-columns:1fr}}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{
+  position:relative;padding-left:1.6rem;margin-bottom:.65rem;color:var(--muted);font-size:.95rem;
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:800;
+}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.2rem}
+.kpis div{background:#f0f7f4;border-radius:12px;padding:.9rem 1rem;border:1px solid var(--line)}
+.kpis strong{display:block;color:var(--brand);font-size:1.3rem}
+.kpis span{font-size:.82rem;color:var(--muted)}
+
+/* contact / footer */
+footer.site{
+  background:#0c4438;color:#c8e5dc;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+footer.site a{color:#e3f1ec}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+@media (max-width:900px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.foot-grid{grid-template-columns:1fr}}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.45rem;font-size:.9rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9fc7ba;
+}
+.copy-btn{
+  border:1px solid rgba(255,255,255,.3);background:transparent;color:#e3f1ec;
+  border-radius:999px;padding:.3rem .85rem;font:inherit;font-size:.82rem;cursor:pointer;
+}
+.copy-btn:hover{background:rgba(255,255,255,.12)}
+.newsletter{display:flex;gap:.5rem;margin-top:.6rem;flex-wrap:wrap}
+.newsletter input{
+  flex:1 1 9rem;min-width:0;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);
+  color:#fff;border-radius:10px;padding:.55rem .8rem;font:inherit;font-size:.88rem;
+}
+.newsletter input::placeholder{color:#9fc7ba}
+.newsletter button{
+  border:0;border-radius:10px;background:var(--accent);color:#2a1a02;font:inherit;
+  font-weight:700;font-size:.88rem;padding:.55rem 1rem;cursor:pointer;
+}
+.newsletter button:hover{background:#f2b657}
+.form-note{font-size:.8rem;color:#9fc7ba;margin-top:.5rem;min-height:1.2em}
+
+/* toast & back-to-top */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translateX(-50%) translateY(20px);
+  background:#12211d;color:#eaf6f2;padding:.62rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);max-width:88vw;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  display:none;place-items:center;box-shadow:0 8px 22px rgba(15,92,75,.35);z-index:60;
+}
+#toTop.show{display:grid}
+#toTop:hover{background:var(--brand-2)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+::selection{background:#c9e7dd;color:#0c4438}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="白菜影院首页">
+      <span class="mark" aria-hidden="true">白</span>白菜影院
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#featured">精选片单</a></li>
+        <li><a href="#library">片库分类</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#journal">影院资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内片源搜索">
+        <input type="search" id="searchInput" placeholder="搜索片名或类型" aria-label="输入片名或类型关键词">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <span class="hero-tag">轻量 · 高清 · 清爽观影</span>
+      <h1 id="heroTitle">白菜影院：把高清电影在线观看变得简单从容</h1>
+      <p class="lead">白菜影院是一个专注高清影视在线观看的免费影视平台，覆盖热映电影、口碑剧集、纪实纪录与国漫日漫等多元内容。我们以轻量页面、清晰分类和顺畅播放为核心，让每一次打开页面都直接抵达想看的作品，不必在繁杂入口之间反复寻找。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#featured">浏览本周精选</a>
+        <a class="btn btn-ghost" href="#library">进入片库分类</a>
+      </div>
+      <div class="hero-stats" aria-label="平台数据概览">
+        <div><strong>12,600+</strong><span>收录影视作品</span></div>
+        <div><strong>28 类</strong><span>细分内容分类</span></div>
+        <div><strong>4K / 1080P</strong><span>高清片源画质</span></div>
+        <div><strong>7×24h</strong><span>线路稳定巡检</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED -->
+  <section class="section" id="featured" aria-labelledby="featuredTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Weekly Selection</span>
+        <h2 id="featuredTitle">本周精选片单：白菜影院编辑推荐</h2>
+        <p class="lead">每周由内容编辑从新上线与高口碑作品中挑选，兼顾类型广度与观看完成度。以下作品均在白菜影院完成画质与音轨校验，可放心收藏到个人片单。</p>
+      </div>
+      <div class="grid grid-3" id="featuredGrid">
+
+        <article class="card" data-tags="电影 剧情 悬疑">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=720&q=70" alt="白菜影院精选剧情电影《长夜车票》影院放映画面" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <div class="meta"><span>电影</span><span>剧情 / 悬疑</span><span>118 分钟</span></div>
+            <h3>长夜车票</h3>
+            <p>一趟跨省夜班列车，六位互不相识的乘客，因为一张被错拿的车票牵出多年前的旧案。叙事克制，光影层次分明，是近期白菜影院剧情类目里完成度较高的一部。</p>
+            <div><span class="tag">剧情</span><span class="tag">悬疑</span><span class="tag">1080P</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="326" aria-pressed="false">♡ <span class="num">326</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="剧集 都市 家庭">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=720&q=70" alt="白菜影院都市家庭剧集《春分之后》人物场景剧照" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <div class="meta"><span>剧集</span><span>都市 / 家庭</span><span>全 24 集</span></div>
+            <h3>春分之后</h3>
+            <p>以一家三代人的搬家决策为切口，铺开城市更新中的妥协与坚持。对白密度高、生活质感足，适合喜欢慢节奏现实题材的观众连续追看。</p>
+            <div><span class="tag">都市</span><span class="tag">家庭</span><span class="tag">全集</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="241" aria-pressed="false">♡ <span class="num">241</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪录片 自然 人文">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=720&q=70" alt="白菜影院自然人文纪录片《山海之间》远景画面" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <div class="meta"><span>纪录片</span><span>自然 / 人文</span><span>6 集</span></div>
+            <h3>山海之间</h3>
+            <p>镜头沿着海岸线向内陆推进，记录六组普通人与自然相处的方式。航拍与微距交替使用，在白菜影院的大屏投放模式下观感尤为突出。</p>
+            <div><span class="tag">纪录片</span><span class="tag">自然</span><span class="tag">4K</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="188" aria-pressed="false">♡ <span class="num">188</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section class="section" id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Library</span>
+        <h2 id="libraryTitle">片库分类：按类型与心情找到下一部</h2>
+        <p class="lead">白菜影院把片库拆成可点击的标签，减少层层跳转。你可以先选大类，再按年代、地区或时长筛选，搜索结果会即时刷新。以下分类卡片同样支持快速过滤。</p>
+      </div>
+
+      <div class="chips" id="tagChips" role="group" aria-label="片库标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="电影">电影</button>
+        <button class="chip" data-tag="剧集">剧集</button>
+        <button class="chip" data-tag="纪录片">纪录片</button>
+        <button class="chip" data-tag="动漫">动漫</button>
+      </div>
+
+      <div class="grid grid-3" id="libraryGrid">
+
+        <article class="card lib-card" data-tags="电影 动作 冒险">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=720&q=70" alt="白菜影院动作冒险电影《逆风航线》场景图" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <div class="meta"><span>电影</span><span>2025</span><span>134 分钟</span></div>
+            <h3>逆风航线</h3>
+            <p>围绕一次跨洋搜救展开的类型片，动作场面调度干净，情绪线索清晰，是片库中适合周末大屏观看的选择。</p>
+            <div><span class="tag">动作</span><span class="tag">冒险</span></div>
+          </div>
+        </article>
+
+        <article class="card lib-card" data-tags="剧集 悬疑 推理">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=720&q=70" alt="白菜影院悬疑推理剧集《雾港来信》剧照" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <div class="meta"><span>剧集</span><span>2026</span><span>全 18 集</span></div>
+            <h3>雾港来信</h3>
+            <p>双线叙事交错推进，线索铺设扎实。白菜影院提供分集进度记忆，跨设备继续观看时无需重新拖动时间轴。</p>
+            <div><span class="tag">悬疑</span><span class="tag">推理</span></div>
+          </div>
+        </article>
+
+        <article class="card lib-card" data-tags="纪录片 美食 生活">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=720&q=70" alt="白菜影院美食生活纪录片《一日三餐》厨房画面" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <div class="meta"><span>纪录片</span><span>2025</span><span>8 集</span></div>
+            <h3>一日三餐</h3>
+            <p>从早市到深夜食堂，记录城市饮食节奏。节奏轻缓，适合下饭观看，也是片库中收藏率较高的纪实内容。</p>
+            <div><span class="tag">美食</span><span class="tag">生活</span></div>
+          </div>
+        </article>
+
+        <article class="card lib-card" data-tags="动漫 奇幻 成长">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=720&q=70" alt="白菜影院奇幻成长动漫《云上邮局》动画画面" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <div class="meta"><span>动漫</span><span>2026</span><span>全 12 集</span></div>
+            <h3>云上邮局</h3>
+            <p>手绘质感的成长故事，色彩明亮、配乐轻柔。适合家庭共同观看，白菜影院提供适合投屏的宽屏比例与字幕样式。</p>
+            <div><span class="tag">奇幻</span><span class="tag">成长</span></div>
+          </div>
+        </article>
+
+        <article class="card lib-card" data-tags="电影 喜剧 爱情">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=720&q=70" alt="白菜影院喜剧爱情电影《周末计划》画面" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <div class="meta"><span>电影</span><span>2024</span><span>106 分钟</span></div>
+            <h3>周末计划</h3>
+            <p>轻喜剧结构，笑点自然不刻意。片库中标注为「轻松解压」标签，适合工作日晚间短暂放松。</p>
+            <div><span class="tag">喜剧</span><span class="tag">爱情</span></div>
+          </div>
+        </article>
+
+        <article class="card lib-card" data-tags="剧集 年代 群像">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=720&q=70" alt="白菜影院年代群像剧集《街角灯火》场景" loading="lazy" width="720" height="450"></div>
+          <div class="body">
+            <div class="meta"><span>剧集</span><span>2025</span><span>全 30 集</span></div>
+            <h3>街角灯火</h3>
+            <p>群像叙事横跨二十年，人物关系复杂但梳理清楚。白菜影院提供角色关系提示，新观众也能较快进入剧情。</p>
+            <div><span class="tag">年代</span><span class="tag">群像</span></div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">当前标签下暂无匹配片源，试试切换到「全部」或使用上方搜索框。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap duo">
+      <div>
+        <span class="eyebrow">How To Watch</span>
+        <h2 id="guideTitle">观影指南：在白菜影院高效找到想看的片</h2>
+        <p class="lead">很多人打开影视平台后，第一件事不是选片，而是犹豫。白菜影院把决策成本压低：先用搜索定位，再用标签缩小范围，最后用片单收尾。</p>
+        <ul class="checklist">
+          <li><strong>第一步 · 明确目标</strong>：知道片名就直接搜索，不知道就进入片库按类型浏览。</li>
+          <li><strong>第二步 · 用标签缩小</strong>：电影、剧集、纪录片、动漫四个大类，配合年代与地区提示快速过滤。</li>
+          <li><strong>第三步 · 看简介判断</strong>：每张卡片保留时长、集数、类型与一句核心描述，先判断再点开。</li>
+          <li><strong>第四步 · 收藏进个人片单</strong>：点击收藏后按钮会变蓝绿高亮，下次回到页面可直接找回。</li>
+          <li><strong>第五步 · 调好画质与字幕</strong>：网络稳定时优先高清线路，移动端建议使用自适应清晰度。</li>
+        </ul>
+      </div>
+      <div class="panel-soft">
+        <h3>不同场景的观看建议</h3>
+        <p style="font-size:.95rem;color:var(--muted)">通勤路上适合单集时长 20 至 40 分钟的短剧与连载动漫；晚间大屏投屏更适合画面信息量大的电影与纪录片；需要陪伴感时，生活纪实类内容往往更容易看完。白菜影院的片库标签会标注适合的时长区间，帮助你在不同时间段做选择。</p>
+        <div class="kpis">
+          <div><strong>3 步</strong><span>从搜索到开始播放</span></div>
+          <div><strong>2 档</strong><span>常规与高清线路</span></div>
+          <div><strong>跨端</strong><span>播放进度同步</span></div>
+          <div><strong>可选</strong><span>字幕与音量偏好</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="section" id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Cinema Journal</span>
+        <h2 id="journalTitle">影院资讯与观片手记</h2>
+        <p class="lead">来自白菜影院内容组的更新记录与观片笔记，聚焦片源上线、类型趋势与播放体验细节。以下内容持续更新。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div>
+          <article class="article">
+            <div class="meta">2026 年 12 月 3 日 · 平台动态</div>
+            <h3>冬季片库完成一轮画质复检</h3>
+            <p>本月对片库中 1,800 余部作品进行了码率与音轨复检，重点修复了部分旧片源的音频延迟问题。</p>
+            <div class="expand" id="ex1">复检覆盖剧情、悬疑、纪录片三个大类，新增了 92 部 1080P 替换源。用户可在播放页下方查看当前线路的画质标识，若出现缓冲频繁，可手动切换至常规线路以保证连续观看。白菜影院后续将保持每月一轮的巡检节奏。</div>
+            <button class="link-btn" data-expand="ex1" aria-expanded="false">展开全文</button>
+          </article>
+
+          <article class="article">
+            <div class="meta">2026 年 11 月 26 日 · 类型观察</div>
+            <h3>现实题材剧集为何更容易被追完</h3>
+            <p>从片库播放完成度看，都市与家庭题材的追完率明显高于强情节类型，原因在于生活化叙事更易在碎片时间续看。</p>
+            <div class="expand" id="ex2">这类作品单集冲突密度不高，但人物关系稳定，观众不需要每次都重新回忆前情。白菜影院因此在剧集卡片中补充了「前情提示」入口，帮助停看多日的用户快速回到剧情。</div>
+            <button class="link-btn" data-expand="ex2" aria-expanded="false">展开全文</button>
+          </article>
+        </div>
+        <div>
+          <article class="article">
+            <div class="meta">2026 年 11 月 18 日 · 播放体验</div>
+            <h3>移动端自适应清晰度上线说明</h3>
+            <p>移动网络波动时，播放器会自动下调清晰度并保持音画同步，网络恢复后再逐步回升，减少手动操作。</p>
+            <div class="expand" id="ex3">该策略优先保障连续播放，弱网环境下画面可能短暂降级。若你使用的是稳定 Wi-Fi，可在播放设置中锁定高清线路，避免自动调整影响观感。桌面端与投屏端默认沿用高清线路。</div>
+            <button class="link-btn" data-expand="ex3" aria-expanded="false">展开全文</button>
+          </article>
+
+          <article class="article">
+            <div class="meta">2026 年 11 月 9 日 · 片单推荐</div>
+            <h3>三部适合周末连看的纪录片</h3>
+            <p>自然、美食与人文各一部，时长控制在 6 至 8 集，适合一个周末完整看完，也方便随时暂停。</p>
+            <div class="expand" id="ex4">推荐顺序为《山海之间》《一日三餐》与一部城市人文短纪录。前两部在片库中均标注了「舒缓」标签，第三部节奏略快，适合作为周末收尾。三部作品都已加入精选片单。</div>
+            <button class="link-btn" data-expand="ex4" aria-expanded="false">展开全文</button>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p class="lead">关于白菜影院的使用方式、片源更新与播放设置，这里汇总了较常被问到的问题。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">白菜影院需要注册才能观看吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">浏览片库与播放均无需注册。收藏与片单功能使用浏览器本地存储保存，更换设备或清理缓存后需要重新标记，建议在同一浏览器内使用以获得连续体验。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">片源多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">常规更新节奏为每周两次，集中在周二与周五。电影与剧集优先，纪录片与动漫按引进批次补充。更新记录会同步发布在「影院资讯」板块，便于查看近期新增内容。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">播放卡顿应该怎么处理？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">先在播放设置中切换线路，通常可以解决大部分缓冲问题；若使用移动网络，可让自适应清晰度生效。仍无改善时，建议刷新页面并检查本地网络带宽占用情况。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何把喜欢的作品加入片单？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">在作品卡片或播放页点击「收藏」按钮，按钮会变为高亮状态，再次点击即可取消。收藏数据保存在本地，不会上传到服务器，因此也更轻量、更少打扰。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">支持投屏到电视吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">移动端与桌面端均支持系统级投屏，播放页面会保留宽屏比例与字幕样式。建议投屏前将清晰度锁定为高清线路，以获得更稳定的画质表现。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="panel">
+        <span class="eyebrow">About</span>
+        <h2 id="aboutTitle">关于白菜影院</h2>
+        <p style="color:var(--muted)">白菜影院从名字开始就带着一种朴素的期待：像日常里最平常的一道菜，随时可取、不必费力。我们把这个想法落到产品上，就是页面轻、入口少、分类清、播放稳。作为免费影视平台，我们更在意你从打开到开始播放之间用了几步，而不是把多少结构堆在首屏。</p>
+        <div class="grid grid-3" style="margin-top:1.4rem">
+          <div>
+            <h3>内容组织</h3>
+            <p style="font-size:.94rem;color:var(--muted)">按类型、年代与地区三层标签组织片库，配合编辑精选片单，让浏览本身成为发现的过程，而不是负担。</p>
+          </div>
+          <div>
+            <h3>播放体验</h3>
+            <p style="font-size:.94rem;color:var(--muted)">双线路切换、自适应清晰度、跨端进度记录，尽量减少手动调整，把注意力留给内容本身。</p>
+          </div>
+          <div>
+            <h3>持续维护</h3>
+            <p style="font-size:.94rem;color:var(--muted)">每月一轮的画质与音频巡检，配合更新记录公开，让片源品质与更新节奏都可被查看与验证。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>白菜影院</h3>
+        <p style="font-size:.9rem;color:#b9ded2">高清电影在线观看的轻量选择，覆盖电影、剧集、纪录片与动漫。页面简洁、分类清晰，让选片这件事回到内容本身。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#featured">精选片单</a></li>
+          <li><a href="#library">片库分类</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#journal">影院资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><button class="copy-btn" id="copyLink" type="button">复制本页链接</button></li>
+        </ul>
+      </div>
+      <div>
+        <h3>订阅更新通知</h3>
+        <p style="font-size:.9rem;color:#b9ded2">填写邮箱，获取每周新片与线路维护提醒。</p>
+        <form class="newsletter" id="newsletter">
+          <input type="email" id="emailInput" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">订阅</button>
+        </form>
+        <p class="form-note" id="formNote" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 白菜影院 · 高清电影在线观看与免费影视平台</span>
+      <span>本页内容为品牌展示与观影指引，数据为平台运营示意。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"白菜影院",
+  "alternateName":"白菜影院免费影视平台",
+  "url":"https://www.example.com/",
+  "description":"白菜影院是专注高清影视在线观看的免费平台，提供电影、剧集、纪录片、动漫等海量片源，支持多端流畅播放与个性化片单推荐。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"白菜影院",
+    "description":"以轻量、高清、清爽观影为核心的免费影视平台"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 2. 搜索前端过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var allCards = Array.prototype.slice.call(document.querySelectorAll('#featuredGrid .card, #libraryGrid .card'));
+  var noResult = document.getElementById('noResult');
+
+  function applySearch(term){
+    term = (term || '').trim().toLowerCase();
+    var visible = 0;
+    allCards.forEach(function(card){
+      var text = (card.textContent + ' ' + (card.getAttribute('data-tags')||'')).toLowerCase();
+      var match = !term || text.indexOf(term) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    if(noResult){
+      noResult.classList.toggle('show', term !== '' && visible === 0);
+    }
+    return visible;
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var term = searchInput.value.trim();
+    if(!term){
+      applySearch('');
+      toast('已显示全部片源');
+      return;
+    }
+    var n = applySearch(term);
+    if(n > 0){
+      toast('找到 ' + n + ' 部与「' + term + '」相关的作品');
+      var lib = document.getElementById('library');
+      if(lib) lib.scrollIntoView({behavior:'smooth', block:'start'});
+    }else{
+      toast('未找到相关片源，换个关键词试试');
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applySearch(''); }
+  });
+
+  /* 3. 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#tagChips .chip'));
+  var libCards = Array.prototype.slice.call(document.querySelectorAll('#libraryGrid .lib-card'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var tag = chip.getAttribute('data-tag');
+      var count = 0;
+      libCards.forEach(function(card){
+        var tags = card.getAttribute('data-tags') || '';
+        var match = (tag === 'all') || tags.indexOf(tag) !== -1;
+        card.style.display = match ? '' : 'none';
+        if(match) count++;
+      });
+      /* 重置搜索框，避免与筛选叠加造成误解 */
+      searchInput.value = '';
+      allCards.forEach(function(c){ c.style.display=''; });
+      if(noResult){ noResult.classList.toggle('show', count === 0); }
+    });
+  });
+
+  /* 4. 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var current = base + (liked ? 1 : 0);
+      if(numEl) numEl.textContent = current;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      toast(liked ? '已为这部作品点赞' : '已取消点赞');
+    });
+  });
+
+  /* 5. 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入个人片单' : '已从个人片单移除');
+    });
+  });
+
+  /* 6. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 7. 资讯展开 */
+  document.querySelectorAll('.link-btn[data-expand]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.getAttribute('data-expand');
+      var target = document.getElementById(id);
+      if(!target) return;
+      var open = target.classList.toggle('show');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起' : '展开全文';
+    });
+  });
+
+  /* 8. 复制链接 Toast */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ toast('页面链接已复制到剪贴板'); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      }else{ fallback(); }
+    });
+  }
+
+  /* 9. 订阅表单反馈 */
+  var newsletter = document.getElementById('newsletter');
+  var emailInput = document.getElementById('emailInput');
+  var formNote = document.getElementById('formNote');
+  if(newsletter){
+    newsletter.addEventListener('submit', function(e){
+      e.preventDefault();
+      var val = emailInput.value.trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      if(!ok){
+        formNote.textContent = '请输入有效的邮箱地址。';
+        formNote.style.color = '#f0b7a7';
+        return;
+      }
+      formNote.textContent = '订阅成功，更新提醒将发送至 ' + val;
+      formNote.style.color = '#bfe9d9';
+      emailInput.value = '';
+      toast('订阅成功，感谢关注白菜影院');
+    });
+  }
+
+  /* 10. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
